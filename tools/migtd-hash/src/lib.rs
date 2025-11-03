@@ -66,9 +66,9 @@ pub fn calculate_servtd_info_hash(
     } else {
         image.read(&mut cfv)?;
     }
-    td_info
-        .rtmr2
-        .copy_from_slice(rtmr2(&cfv, is_ra_disabled)?.as_slice());
+    //td_info
+    //    .rtmr2
+    //    .copy_from_slice(rtmr2(&cfv, is_ra_disabled)?.as_slice());
 
     if (servtd_attr & SERVTD_ATTR_IGNORE_ATTRIBUTES) != 0 {
         td_info.attributes.fill(0);

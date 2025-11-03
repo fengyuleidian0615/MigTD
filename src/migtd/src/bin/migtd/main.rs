@@ -43,7 +43,7 @@ pub fn runtime_main() {
     basic_info();
 
     // Measure the input data
-    do_measurements();
+    //do_measurements();
 
     migration::event::register_callback();
 
